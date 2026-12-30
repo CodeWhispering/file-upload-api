@@ -4,7 +4,7 @@
   "description": "API de upload de arquivos: envio em partes que retoma de onde parou, tipo detectado pelo conteúdo, cota por usuário, miniaturas de imagens, links temporários assinados e limpeza automática. Node.js e SQLite; sharp para as miniaturas.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "node scripts/dev.js",

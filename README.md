@@ -2,7 +2,7 @@
 
 # Baú — API de upload de arquivos
 
-[![Testes](https://github.com/NullVulp/file-upload-api/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/file-upload-api/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/file-upload-api/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/file-upload-api/actions/workflows/testes.yml)
 
 API e painel para guardar e compartilhar arquivos, feitos em Node.js com SQLite embutido. O Baú cuida dos problemas difíceis de um upload de verdade:
 
