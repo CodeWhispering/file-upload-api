@@ -1,0 +1,29 @@
+{
+  "name": "file-upload-api",
+  "version": "1.0.0",
+  "description": "API de upload de arquivos: envio em partes que retoma de onde parou, tipo detectado pelo conteúdo, cota por usuário, miniaturas de imagens, links temporários assinados e limpeza automática. Node.js e SQLite; sharp para as miniaturas.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource/rubik": "^5.3.0",
+    "@fontsource/space-mono": "^5.3.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
